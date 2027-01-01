@@ -3,3 +3,6 @@ patch:
   "switches/@1/reset": 0 # emoji
   "switches/@4/reset": 1 # transcription
   "translator/dictionary": rime_mint_custom
+  # 简拼单独记词频，见 lua/abbrev_learner.lua。全拼仍走原来的用户词库。
+  "engine/translators/+": lua_translator@*abbrev_learner
+  "abbrev_learner/initial_quality": 1000000000
